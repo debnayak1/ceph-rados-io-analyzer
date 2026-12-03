@@ -1,0 +1,13 @@
+pool: bench
+conf: /etc/ceph/ceph.conf
+cluster: ceph
+name: client.admin
+op: write
+threads: 4
+iodepth: 16
+objects: 16
+object_size: 4096
+io_size: 4096
+warmup: 2
+runtime: 10
+prefix: rados-io-analyzer
